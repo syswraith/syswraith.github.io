@@ -177,6 +177,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "public/fonts": "fonts" });
   eleventyConfig.addPassthroughCopy({ "public/.nojekyll": ".nojekyll" });
   eleventyConfig.addPassthroughCopy({ "public/favicon.ico": "favicon.ico" });
+  eleventyConfig.addPassthroughCopy({ "public/Resume.pdf": "Resume.pdf" });
   eleventyConfig.addPassthroughCopy("content/**/*.{png,jpg,jpeg,gif,webp,svg,ico,pdf,txt,xml,webm,mp4,mp3}");
   eleventyConfig.on("eleventy.after", async ({ dir }) => {
     const srcRoot = path.resolve(dir.input);
@@ -300,6 +301,7 @@ export default function (eleventyConfig) {
     <a href="/projects/">Projects</a>
     <a href="/blogs/">Blog</a>
     <a href="/notes/">Notes</a>
+    <a href="/Resume.pdf">Resume</a>
   </nav>
   <hr class="site-rule">
 </header>
