@@ -78,5 +78,6 @@ description: Problem solutions and notes.
 * [Leetcode 3731: Find Missing Elements](/braindev/leetcode/3731/)
 * [Leetcode 3834: Merge Adjacent Equal Elements](/braindev/leetcode/3834/)
 * [Leetcode 66: Plus One](/braindev/leetcode/66/)
+* [Leetcode 125: Valid Palindrome](/braindev/leetcode/125/)
 * [Leetcode 744: Find Smallest Letter Greater Than Target](/braindev/leetcode/744/)
 * [Leetcode 860: Lemonade Change](/braindev/leetcode/860/)
