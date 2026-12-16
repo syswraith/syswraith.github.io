@@ -35,3 +35,7 @@ What I'm up to currently is
   Virtual machines are a nice level of abstraction between software and the hardware. This project helped me appreciate decoupled architecture that modern programming languages use to keep code reusable.
 * [Some more pointer magic with Memory Arenas](/blogs/some-more-pointer-magic-with-memory-arenas/)  
   Memory management is torture. Smart pointers are complicated. Memory arenas sit somewhere right in between.
+
+---
+
+[prev](https://ring.seggs.lol/redirect?from=syswraith&dir=prev) [threadlocked!](https://threadlocked.xyz/) [next](https://ring.seggs.lol/redirect?from=syswraith&dir=next)
