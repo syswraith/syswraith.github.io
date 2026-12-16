@@ -38,4 +38,4 @@ What I'm up to currently is
 
 ---
 
-<center>[prev](https://ring.seggs.lol/redirect?from=syswraith&dir=prev) [threadlocked!](https://threadlocked.xyz/) [next](https://ring.seggs.lol/redirect?from=syswraith&dir=next)</center>
+[prev](https://ring.seggs.lol/redirect?from=syswraith&dir=prev) [threadlocked!](https://threadlocked.xyz/) [next](https://ring.seggs.lol/redirect?from=syswraith&dir=next)
